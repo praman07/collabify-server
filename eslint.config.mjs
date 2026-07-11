@@ -3,7 +3,6 @@ import tseslint from "typescript-eslint";
 import prettier from "eslint-config-prettier/flat";
 import globals from "globals";
 import boundaries from "eslint-plugin-boundaries";
-
 export default tseslint.config(
   {
     ignores: [
